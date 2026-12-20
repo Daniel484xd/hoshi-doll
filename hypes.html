@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hoshi Doll — Modalidad Hypes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div style="width:100%;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;padding:0 0 72px;gap:28px;background:linear-gradient(180deg, var(--bg-alt), var(--bg));">
+
+  <!-- NIEVE GLOBAL -->
+  <div class="snow-layer" id="snowLayer"></div>
+
+  <!-- MENU BAR -->
+  <div class="glass" style="position:sticky;top:0;z-index:40;width:100%;box-sizing:border-box;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;border-radius:0 0 18px 18px;">
+    <a href="index.html" style="display:inline-flex;align-items:center;gap:6px;color:var(--muted);font-size:14px;font-weight:600;">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke="var(--muted)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Volver a Hoshi Doll
+    </a>
+    <div style="position:relative;">
+      <button id="menuBtn" aria-label="Abrir menú" style="background:var(--glass-strong);border:1px solid var(--glass-border);border-radius:999px;width:40px;height:40px;display:flex;align-items:center;justify-content:center;cursor:pointer;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="var(--ink)" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <div id="menuPanel" class="glass" style="display:none;position:absolute;top:48px;right:0;min-width:210px;border-radius:16px;padding:8px;flex-direction:column;gap:2px;box-shadow:0 18px 40px -18px rgba(43,58,48,0.4);">
+        <a href="resenas.html" class="menu-item" style="display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;font-size:14px;font-weight:600;">⭐ Reseñas</a>
+        <a href="faq.html" class="menu-item" style="display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;font-size:14px;font-weight:600;">❓ Preguntas frecuentes</a>
+        <a href="https://wa.me/527225264889?text=%C2%A1Hola!%20Tengo%20una%20duda%20sobre%20Hoshi%20Doll." target="_blank" class="menu-item" style="display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px;font-size:14px;font-weight:600;">✉️ Contacto</a>
+      </div>
+    </div>
+  </div>
+
+  <div style="width:100%;max-width:640px;box-sizing:border-box;padding:34px 24px 0;display:flex;flex-direction:column;gap:18px;">
+    <span style="display:inline-flex;align-self:flex-start;align-items:center;gap:6px;background:var(--glass);border:1px solid var(--glass-border);color:var(--gold);font-size:12px;font-weight:700;padding:6px 14px;border-radius:999px;">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 7h10M7 7l3-3M7 7l3 3M17 17H7M17 17l-3-3M17 17l-3 3" stroke="var(--gold)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Apoyo mutuo
+    </span>
+    <h1 style="margin:0;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(32px,6vw,46px);">Hypes</h1>
+    <p style="margin:0;color:var(--muted);font-size:16px;line-height:1.7;">Súmate al intercambio de apoyo mutuo: aquí sí devuelves follow a quienes te siguen, y la comunidad crece pareja, todos los días. 🤝🍃</p>
+
+    <div style="width:100%;display:flex;flex-direction:column;gap:14px;margin-top:4px;">
+
+      <div class="glass" style="border-radius:18px;padding:22px 24px;display:flex;flex-direction:column;gap:10px;">
+        <div style="display:flex;align-items:center;gap:12px;">
+          <span style="width:30px;height:30px;border-radius:999px;background:var(--pine);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;flex:0 0 auto;">1</span>
+          <h3 style="margin:0;font-family:'Fraunces',serif;font-size:18px;font-weight:600;">Únete a los grupos de intercambio 👥</h3>
+        </div>
+        <p style="margin:0 0 0 42px;color:var(--muted);font-size:15px;line-height:1.7;">Te compartimos una serie de grupos de Instagram y WhatsApp donde hay personas buscando crecer igual que tú, a través de follow mutuo.</p>
+      </div>
+
+      <div class="glass" style="border-radius:18px;padding:22px 24px;display:flex;flex-direction:column;gap:10px;">
+        <div style="display:flex;align-items:center;gap:12px;">
+          <span style="width:30px;height:30px;border-radius:999px;background:var(--frost);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;flex:0 0 auto;">2</span>
+          <h3 style="margin:0;font-family:'Fraunces',serif;font-size:18px;font-weight:600;">Sigue a los demás miembros 🔁</h3>
+        </div>
+        <p style="margin:0 0 0 42px;color:var(--muted);font-size:15px;line-height:1.7;">Dentro de esos grupos, sigues a las cuentas que están participando. Así arranca el intercambio: aquí el follow sí va en los dos sentidos.</p>
+      </div>
+
+      <div class="glass" style="border-radius:18px;padding:22px 24px;display:flex;flex-direction:column;gap:10px;">
+        <div style="display:flex;align-items:center;gap:12px;">
+          <span style="width:30px;height:30px;border-radius:999px;background:var(--berry);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;flex:0 0 auto;">3</span>
+          <h3 style="margin:0;font-family:'Fraunces',serif;font-size:18px;font-weight:600;">Reporta tu evidencia 📸</h3>
+        </div>
+        <p style="margin:0 0 0 42px;color:var(--muted);font-size:15px;line-height:1.7;">Aquí no hay un grupo donde subir tu evidencia: le mandas la captura directo a la persona que seguiste, para que vea que ya le diste follow.</p>
+      </div>
+
+      <div class="glass" style="border-radius:18px;padding:22px 24px;display:flex;flex-direction:column;gap:10px;">
+        <div style="display:flex;align-items:center;gap:12px;">
+          <span style="width:30px;height:30px;border-radius:999px;background:var(--gold);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;flex:0 0 auto;">4</span>
+          <h3 style="margin:0;font-family:'Fraunces',serif;font-size:18px;font-weight:600;">Recibe tu follow de regreso 💚</h3>
+        </div>
+        <p style="margin:0 0 0 42px;color:var(--muted);font-size:15px;line-height:1.7;">Al ver tu evidencia, esa persona te sigue de vuelta. Repites esto con cada persona del grupo, y así vas sumando seguidores poco a poco.</p>
+      </div>
+
+      <div class="glass" style="border-radius:18px;padding:22px 24px;display:flex;flex-direction:column;gap:8px;border:1px solid var(--glass-border);">
+        <h3 style="margin:0;font-family:'Fraunces',serif;font-size:18px;font-weight:600;color:var(--gold);">Sé constante ✨</h3>
+        <p style="margin:0;color:var(--muted);font-size:15px;line-height:1.7;">En Hypes el crecimiento depende más de ti: entre más activ@ estés siguiendo, devolviendo follow y promocionando tu cuenta, más rápido creces. Si participas poco, el avance también será más lento.</p>
+      </div>
+
+    </div>
+
+    <a href="https://wa.me/527225264889?text=%C2%A1Hola!%20Quiero%20unirme%20a%20Hoshi%20Doll%20como%20Hypes." target="_blank" class="cta" style="margin-top:6px;align-self:flex-start;display:inline-flex;align-items:center;gap:10px;color:var(--gold-ink);font-weight:700;font-size:16px;padding:16px 30px;border-radius:999px;">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" stroke="var(--gold-ink)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Escríbeme por WhatsApp
+    </a>
+  </div>
+</div>
+
+<script src="js/fx.js"></script>
+<script src="js/snow.js"></script>
+<script src="js/menu.js"></script>
+<script>
+  initSnow(18, 53);
+  initMenu();
+</script>
+</body>
+</html>

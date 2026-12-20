@@ -1,0 +1,54 @@
+HOSHI DOLL — Sitio web estático
+================================
+
+Qué es esto
+-----------
+Esta carpeta trae tu página completa ya convertida a HTML normal, lista
+para subir a cualquier hosting gratis (Netlify, GitHub Pages, Vercel, etc.)
+sin que dependa de claude.ai.
+
+Está organizada en archivos separados para que sea fácil de editar:
+
+  index.html      -> Página principal (Hoshi Doll)
+  admin.html      -> Modalidad Admin
+  hypes.html      -> Modalidad Hypes
+  resenas.html    -> Reseñas
+  faq.html        -> Preguntas frecuentes
+  css/styles.css  -> Todos los estilos (colores, fuentes, animaciones)
+  js/snow.js      -> Efecto de nieve cayendo
+  js/menu.js      -> Menú de hamburguesa (☰)
+  js/fx.js        -> Chispitas al dar clic
+  js/contact.js   -> Buzón de preguntas (solo en index.html)
+  img/            -> Todas las fotos del sitio
+
+Cómo subirlo GRATIS (la forma más fácil: Netlify)
+--------------------------------------------------
+1. Entra a https://app.netlify.com/drop
+2. Arrastra esta carpeta completa (la carpeta "static_site", no un solo
+   archivo) a esa página.
+3. En segundos te da un link tipo: https://algo-al-azar.netlify.app
+4. ¡Listo! Ya cualquiera lo puede abrir en Chrome, en el celular, donde sea.
+
+Si quieres un nombre más bonito (gratis igual)
+------------------------------------------------
+Dentro de Netlify, una vez subido el sitio, ve a "Site configuration" ->
+"Change site name" y puedes poner algo como: hoshidoll.netlify.app
+
+Si más adelante quieres tu propio dominio (hoshidoll.com)
+-----------------------------------------------------------
+Lo compras en un sitio como Namecheap o GoDaddy (unos $10-15 USD al año)
+y lo conectas desde el mismo panel de Netlify ("Domain settings" ->
+"Add custom domain"). Puede tardar desde unas horas hasta 24-48 horas en
+activarse del todo.
+
+Cómo editar algo después
+--------------------------
+- Para cambiar texto: abre el .html de esa página con cualquier editor
+  de texto (hasta el Bloc de notas sirve) y busca el texto que quieres
+  cambiar.
+- Para cambiar colores: todo está en css/styles.css, en la parte de
+  arriba donde dice ":root".
+- Después de editar, vuelve a arrastrar la carpeta completa a Netlify
+  Drop para actualizar el sitio en línea.
+
+Cualquier duda, me preguntas. 🎄✦
